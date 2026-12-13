@@ -67,6 +67,3 @@ The scans I ran reported **zero infected files**. That means ClamAV found no mat
 - Do not post personal file paths, usernames, private scan logs, or screenshots containing personal information.
 - This project documents a personal lab, not professional incident response or malware removal.
 
-## Evidence to add
-
-To make the project easier to review, add a screenshot of the sanitized scan summary or a short text sample showing the command and final summary. Remove usernames and personal paths first. Do not invent or edit scan results.
